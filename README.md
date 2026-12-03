@@ -193,6 +193,7 @@
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/prathamesh-jr/DSA_questions/tree/master/0006-zigzag-conversion) |
 | [0942-di-string-match](https://github.com/prathamesh-jr/DSA_questions/tree/master/0942-di-string-match) |
 | [0949-largest-time-for-given-digits](https://github.com/prathamesh-jr/DSA_questions/tree/master/0949-largest-time-for-given-digits) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/prathamesh-jr/DSA_questions/tree/master/1233-remove-sub-folders-from-the-filesystem) |
